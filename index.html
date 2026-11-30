@@ -7,17 +7,22 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
-header{padding:25px 20px;background:#1b1b1b;border-bottom:1px solid #444}
-h1{margin:0;font-size:27px;letter-spacing:1px}
-header p{color:#aaa;margin:7px 0 0}
-nav{display:flex;gap:8px;overflow-x:auto;padding:12px;background:#181818}
-nav button{background:#292929;color:white;border:1px solid #444;border-radius:8px;padding:11px 15px;white-space:nowrap}
-nav button.active{background:white;color:black}
-main{padding:18px;max-width:850px;margin:auto}
+header{text-align:center;padding:25px;background:#191919;border-bottom:2px solid #d5a928}
+h1{color:#e5bd45;margin:0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;padding:14px;background:#191919}
+button{background:#292929;color:white;border:1px solid #555;padding:12px;border-radius:7px;cursor:pointer}
+nav button.active,button:hover{background:#d5a928;color:#111}
+main{max-width:950px;margin:auto;padding:18px}
 section{display:none}
 section.active{display:block}
-h2{font-size:23px}
-.card{background:#202020;border:1px solid #383838;border-radius:12px;padding:17px;margin:12px 0}
-.card h3{margin-top:0}
-.muted{color:#aaa}
-input,select,textarea{width:100%;padding:12px;margin:7px 0 13px;background:#292929;color:white;border:1px solid #555;border-radius:7px}
+h2,h3{color:#e5bd45}
+.card{background:#1d1d1d;border:1px solid #444;border-radius:9px;padding:16px;margin:12px 0}
+p,li{line-height:1.5;color:#ddd}
+.muted{color:#999}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:10px;border-bottom:1px solid #444}
+th{color:#e5bd45}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
