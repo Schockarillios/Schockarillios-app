@@ -26,3 +26,27 @@ footer{text-align:center;color:#888;padding:25px}
 </style>
 </head>
 <body>
+  <header>
+  <h1>Schockarillios</h1>
+  <p>Unsere Club-App</p>
+</header>
+
+<nav>
+  <button class="active" onclick="showPage('start',this)">Start</button>
+  <button onclick="showPage('spieltage',this)">Spieltage</button>
+  <button onclick="showPage('strafen',this)">Strafen</button>
+  <button onclick="showPage('mitglieder',this)">Mitglieder</button>
+  <button onclick="showPage('statistik',this)">Statistik</button>
+  <button onclick="showPage('rangliste',this)">Rangliste</button>
+  <button onclick="showPage('kasse',this)">Kasse</button>
+  <button onclick="showPage('events',this)">Events</button>
+  <button onclick="showPage('news',this)">News</button>
+  <button onclick="showPage('profil',this)">Profil</button>
+</nav>
+
+<main>
+  <section id="start" class="active">
+    <h2>Willkommen bei Schockarillios</h2>
+    <div class="card">
+      <h3>Unsere Club-App</h3>
+      <p>Hier verwalten wir Spiel
